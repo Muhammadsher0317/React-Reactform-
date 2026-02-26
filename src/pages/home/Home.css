@@ -1,0 +1,616 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+header{
+   height: 100vh;
+    background-image: url("/imgs/homeheader.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero .container{
+    display: flex;
+   justify-content: center;
+   align-items: center;
+    padding: 30px 0px;
+   
+    border-bottom: linear-gradient(231.88deg, #111214 35.95%, #111214 57.97%);
+}
+.heroinfo{
+    width: 600px;
+    height: 309px;
+    align-items: start;
+}
+.heroinfo h1{
+    font-size: 130px;
+  font-family: "Anton", sans-serif;
+    line-height: 140px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    font-weight: 400;
+    padding: 10px 0px;
+}
+.heroinfo h3{
+    font-size: 24px;
+    font-weight: 700;
+    color: #FE390C;
+}
+.heroinfo h3 span{
+    color: #FFFFFF;
+}
+.hero img{
+    width: 550px;
+    height: 600px;
+}
+.heroinfo h4{
+    font-size: 16px;
+    font-weight: 300;
+    margin-bottom: 20px;
+    color: #FFFFFF;
+}
+.heroinfo button{
+    width: 130px;
+    text-transform: capitalize;
+   border-radius: 4px;
+    height: 47px;
+    background-color: #FE390C;
+color: white;
+border: none;
+
+}
+.iconscards{
+    display: flex;
+ flex-direction: column;
+  gap: 30px;
+    align-items: center;
+
+}
+.iconsrow{
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFFFFF1A;
+}
+.iconscards svg{
+    width: 24px;
+    height: 24px;
+    color: white;
+}
+.aboutme .container{
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 10px;
+padding: 20px 0px;
+}
+.abouthalfimg{
+    display: flex;
+    width: 45%;
+    align-items: center;
+    justify-content: space-between;
+ gap: 10px;
+}
+.aboutrightimg{
+    width: 45%;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+.imgwithperson img{
+    width: 230px;
+    height: 250px;
+
+}
+.imgwithnumber{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+      width: 100px;
+    height: 100px;
+
+}
+.imgwithnumber h1{
+    font-size: 14px;
+    font-weight: 700;
+    color: #111214;
+    align-content: center;
+}
+.imgwithnumber span{
+    font-size: 64px;
+    font-weight: 600;
+    color: #FE390C;
+}
+.rightrightimg{
+    width: 20%;
+    font-size: 60px;
+    font-weight: 700;
+}
+.rightrightimg span{
+   font-size: 80px;
+    font-weight: 600;
+    color: #FE390C;
+}
+.rightleftimg{
+    display: flex;
+    flex-direction: column;
+width: 80%;}
+.rightleftimg h1{
+    font-size: 40px;
+    font-weight: 600;
+    color: #111214;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+}
+.rightleftimg p{
+    color: #A9A9AA;
+    font-size: 14px;
+
+    font-weight: 400;
+    margin-bottom: 20px;
+    line-height: 130%;
+}
+.imght .container{
+    padding: 80px 50px ;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.imght img{
+    width: 147px;
+    height: 28px;
+}
+.work{
+    background-image: url("/imgs/bacroundimg.svg");
+    height: 50vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+.work .container{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+}
+.work h1{
+    font-size: 40px;
+    font-weight: 400;
+    color: #FFFFFF;
+    text-transform: capitalize;
+    margin-top: 100px;
+    margin-bottom: 20px;
+}
+.work button{
+    width: 138px;
+    height: 47px;
+    background-color: #FE390C;
+    color: white;
+    border-radius: 4px;
+    border: none;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+.work p{
+    color: #A9A9AA;
+    font-size: 14px;
+    font-weight: 400;
+    gap: 20px;
+
+}
+.work p svg{
+    color: #FE390C;
+    font-size: 20px;
+    font-weight: 500;
+}
+.myservice{
+    height: 70vh;
+}
+.myservice .container{
+    height: 50vh;
+    padding: 20px 0px;
+
+}
+.myservice h1{
+    text-align: center;
+    font-size: 40px;
+    font-weight: 400;
+    color: #111214;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: capitalize;
+      font-family: "Anton", sans-serif;
+    gap: 20px;
+}
+.myservice h1 span{
+    font-size: 80px;
+    font-weight: 400;
+      font-family: "Anton", sans-serif;
+    color: #FE390C;
+
+}
+.myservicecards{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 0px;
+
+}
+.myservucebox{
+    background-color: #F7F7F7;
+    height: 300px;
+    width: 22%;
+    display: flex;
+    flex-direction: column;
+ padding: 30px;
+}
+.myservucebox:hover{
+   background-color: #FE390C;
+    color: white;
+}
+.myservucebox svg{
+    width: 32px;
+    height: 32px;
+    color: #FE390C;
+
+    margin-bottom: 20px;
+}
+.myservucebox:hover svg{
+    color: white;
+}
+
+.ocupation{
+    font-size: 16px;
+    font-weight: 700;
+    color: #111214;
+    margin-bottom: 30px;
+}
+.myservucebox:hover .ocupation{
+    color: white;
+}
+.myservucebox:hover p{
+    color: #FFD7CE;
+}
+.myservucebox p{
+    font-size: 14px;
+    font-weight: 500;
+    color: #A9A9AA;
+    line-height: 24px;
+    letter-spacing: -2%;
+}
+.myporitolios .container{
+    height: 70vh;
+     background-color:#F7F7F7 ;
+    padding: 20px 0px;
+}
+.portifoliorow{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.portifoliorow h1{
+  font-size: 60px;
+  font-weight: 400;
+  gap: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  text-transform:uppercase;
+  font-family: "Anton", sans-serif;
+}
+.portifoliorow h1 span{
+    color: #FE390C;
+    font-size: 80px;
+    font-weight: 400;
+    font-family: "Anton", sans-serif;
+}
+.portifoliobtn{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.portifoliobtn button{
+    width: 115px;
+    transition: all 0.4s ease-in-out;
+     height: 39px;
+     font-size: 12px;
+     font-weight: 600;
+     color: #A9A9AA;
+     background: transparent;
+     border-radius: 4px;
+     border: none;
+}
+.portifoliobtn button:nth-child(1){
+    width: 56px;
+    height: 39px;
+}
+.portifoliobtn button:hover{
+    cursor: pointer;
+    border: 1px solid #FE390C;
+    border-radius: 4px;
+    color: #FE390C;
+    transform: translateY(-5px) scale(1.05);
+    
+}
+.portifoliobtn button:nth-child(3){
+    width: 120px;
+}
+.rowportifolioicon{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+   
+}
+.rowportifolioicon button{
+    width: 40px;
+    height: 40px;
+    border: none;
+    background-color: #FE390C;
+    color: white;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.4s ease-in-out;
+}
+.rowportifolioicon button:hover{
+    transform: translateY(-5px) scale(1.04);
+}
+.portifoolioimg{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 0px;
+    gap: 20px;
+}
+.portifolioimgs{
+    width: 30%;
+}
+.portifolioimgs img{
+    width: 100%;
+}
+
+
+.testimosol{
+    height: 80vh;
+    align-content: center;
+}
+.testimosol .container{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 30px 0px;
+}
+.testimosol  img{
+width: 366px;
+height: 422px;
+}
+.testomiolinfo{
+    width: 500px;
+  
+}
+.testnonumber {
+    font-size: 80px;
+    font-weight: 600;
+    margin-top: 40px;
+    color: #111214;
+    display: flex;
+    text-transform: uppercase;
+    gap: 20px;
+
+     font-family: "Anton", sans-serif;
+}
+.testnonumber .numberslar   {
+    font-size: 80px;
+    color: #FE390C;
+    font-weight: 600;
+    display: flex;
+    margin-bottom: 80px;
+     font-family: "Anton", sans-serif;
+}
+.testomiolinfo p{
+    font-weight: 525;
+    font-size: 15px;
+    line-height: 32px;
+    margin-bottom: 40px;
+}
+.testomiolinfo h3{
+    font-size: 16px;
+    font-weight: 700;
+    color: #FE390C;
+    margin-bottom: 10px;
+}
+.testomiolinfo h4{
+    color: #A9A9AA;
+    font-size: 14px;
+    font-weight: 600;
+
+}
+.testoright {
+ width: 100px;
+
+}
+.testoright h1{
+margin-top: 50px;
+font-size: 24px;
+font-weight: 400;
+color:#A9A9AA;
+display: flex;
+gap: 3px;
+ font-family: "Anton", sans-serif;
+margin-bottom: 280px;
+}
+.testoright span{
+      font-family: "Anton", sans-serif;
+    color: #FE390C;
+}
+.contaclinfo{
+    background-color: #111214;
+}
+.contaclinfo .container{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 0px;
+    justify-content: space-between;
+}
+.contactrights{
+    width: 40%;
+    height: 500px;
+}
+.contactlefts{
+width: 58%;
+height: 500px;
+}
+
+.contactlefts h1{
+    font-size: 24px;
+    font-weight: 400;
+      font-family: "Anton", sans-serif;
+    color: #FFFFFF;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+.contactlefts h1 span{
+    color: #FE390C;
+      font-family: "Anton", sans-serif;
+}
+.contacslar{
+    font-size: 80px;
+    font-weight: 400;
+    margin-bottom: 50px;
+       font-family: "Anton", sans-serif;
+    color: #FE390C;text-transform: uppercase;
+}
+.contacslar span{
+       font-family: "Anton", sans-serif;
+       color: white;
+}
+.iconwithnumber{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 40px;
+    margin-bottom: 40px;
+
+}
+.iconwithnumber svg{
+    color: #FE390C;
+    width: 24px;
+    height: 24px;
+}
+.displrow {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.displrow h1{
+    font-size: 14px;
+    font-weight: 500;
+    color: #FFFFFF;
+
+}
+.displrow h3{
+    font-size: 14px;
+    font-weight: 500;
+    color:#A9A9AA;
+    
+}
+.displrowicon{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 30px;
+}
+.displrowicon svg{
+    color: white;
+    font-size: 30px;
+    font-weight: 400;
+}
+.iconrow{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    align-content: center;
+    height: 50px;
+    background-color: gray;
+    border-radius: 50%;
+}
+.contactleft{
+    height: 100px;
+    display: flex;
+   
+    justify-content: space-between;
+    gap: 30px;
+}
+.yoursname{
+    width: 48%;
+}
+.yoursname h3{
+    font-weight: 500;
+    font-size: 14px;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+
+}
+.addreslar h3{
+    font-weight: 500;
+    font-size: 14px;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+
+}
+.namesinput{
+    width: 100%;
+    padding-left: 10px;
+    border-radius: 5px;
+   background-color: #CACDD11A;
+    border: 2px solid gray;
+    height: 40px;
+    color: white;
+}
+.adresinput{
+    width: 100%;
+    padding-left: 10px;
+    border-radius: 5px;
+    background-color: #CACDD11A;
+    border: 2px solid gray;
+    height: 40px;
+    color: white;
+}
+.addreslar{
+    width: 48%;
+}
+.message h3{
+    font-size: 13px;
+    font-weight: 500;
+    color: white;
+    margin-bottom: 20px;
+}
+.message{
+    width: 100%;
+}
+.inputs{
+    align-content: start;
+    height: 124px;
+    background-color: #CACDD11A;
+    width: 100%;
+    border: none;
+    margin-bottom: 60px;
+}
+.sendmesage{
+    width: 147px;
+    height: 47px;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 600;
+    border: none;
+    background-color: #FE390C;
+}

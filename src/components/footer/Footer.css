@@ -1,0 +1,23 @@
+.footer .container{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+ font-size: 14px;
+ font-weight: 600;
+height: 40px;
+}
+.footer{
+    background-color: #0C0C0E;
+}
+.footer h3{
+     font-size: 14px;
+ font-weight: 600;
+ color: #A9A9AA;
+}
+.footer h3 span{
+    color: #ffff;
+     font-size: 14px;
+ font-weight: 600;
+}

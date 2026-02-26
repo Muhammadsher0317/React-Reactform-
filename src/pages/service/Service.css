@@ -1,0 +1,34 @@
+.servioce .container{
+ display: flex;
+flex-direction: column;
+align-content: center;
+justify-content: center;
+
+  font-family: "Anton", sans-serif;}
+
+.servioce h1{
+       display: flex;
+    align-items: center;
+    justify-content: center;
+      font-family: "Anton", sans-serif;
+    flex-direction: column;
+    margin-top: 15%;
+    line-height: 154px;
+     color: white;
+    font-size: 130px;
+    letter-spacing: 1.5;
+    text-transform: uppercase;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.servioce h3{
+    font-size: 16px;
+font-weight: 700;
+color: gray;
+text-align: center;
+}
+
+.servioce h3 span{
+    color: white;
+}
